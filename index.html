@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Game Developer Portfolio — Parking Master 3D &amp; Word Jioz</title>
+    <meta
+      name="description"
+      content="Portfolio of a 2D/3D game developer from Nepal. Creator of Parking Master 3D and Word Jioz."
+    />
+    <link rel="icon" href="assets/parking-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="scanlines" aria-hidden="true"></div>
+    <div class="crt-vignette" aria-hidden="true"></div>
+
+    <!-- ===== NAV ===== -->
+    <header class="cabinet-nav">
+      <a href="#top" class="brand">
+        <span class="brand-mark">◆</span>
+        <span class="brand-text">PLAYER<span>_DEV</span></span>
+      </a>
+      <nav class="hud-nav" aria-label="Primary">
+        <a href="#about" data-num="01">About</a>
+        <a href="#skills" data-num="02">Skills</a>
+        <a href="#projects" data-num="03">Projects</a>
+        <a href="#contact" data-num="04">Contact</a>
+      </nav>
+      <div class="coin-count" aria-hidden="true">
+        <span class="coin">●</span> <span id="coinTotal">02</span> GAMES SHIPPED
+      </div>
+      <button
+        class="burger"
+        id="burger"
+        aria-label="Open menu"
+        aria-expanded="false"
+      >
+        <span></span><span></span><span></span>
+      </button>
+    </header>
+
+    <!-- ===== MOBILE MENU ===== -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#about">01 — About</a>
+      <a href="#skills">02 — Skills</a>
+      <a href="#projects">03 — Projects</a>
+      <a href="#contact">04 — Contact</a>
+    </div>
+
+    <!-- ===== HERO / TITLE SCREEN ===== -->
+    <section class="hero" id="top">
+      <div class="hero-inner">
+        <p class="eyebrow blink">◉ ONE PLAYER · READY</p>
+        <h1 class="hero-title">
+          <span class="glitch" data-text="I BUILD">I BUILD</span>
+          <span class="hero-title-alt">WORLDS YOU CAN PARK IN</span>
+          <span class="hero-title-alt2"
+            >&amp; PUZZLES YOU CAN LOSE YOURSELF IN</span
+          >
+        </h1>
+        <p class="hero-sub">
+          2D &amp; 3D game developer from Nepal — designing, coding and shipping
+          mobile games from first sketch to final build. Creator of
+          <strong>Parking Master 3D</strong> and <strong>Jioz Word</strong>.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">▶ PRESS START</a>
+          <a href="#contact" class="btn btn-ghost">Continue →</a>
+        </div>
+      </div>
+
+      <div
+        class="hero-screen"
+        role="img"
+        aria-label="Arcade screen cycling through gameplay screenshots"
+      >
+        <div class="hero-screen-glow"></div>
+        <div class="hero-screen-frame">
+          <img
+            src="assets/3d/icon.png"
+            alt="Parking Master 3D gameplay"
+            class="hero-slide active"
+          />
+          <img
+            src="assets/2d/8.png"
+            alt="Word Jioz gameplay"
+            class="hero-slide"
+          />
+          <!-- <img src="assets/parking-selectcar.png" alt="Parking Master 3D car select" class="hero-slide">
+      <img src="assets/2d/7.png" alt="Word Jioz puzzle select" class="hero-slide"> -->
+          <div class="hero-screen-scan"></div>
+        </div>
+        <div class="hero-screen-label">LIVE FEED — NOW PLAYING</div>
+      </div>
+
+      <!-- <div class="level-progress" aria-hidden="true">
+    <span class="lp-seg active" data-label="ABOUT"></span>
+    <span class="lp-seg" data-label="SKILLS"></span>
+    <span class="lp-seg" data-label="PROJECTS"></span>
+    <span class="lp-seg" data-label="CONTACT"></span>
+  </div> -->
+    </section>
+
+    <main>
+      <!-- ===== LEVEL 01 — ABOUT ===== -->
+      <section class="level" id="about">
+        <div class="level-head">
+          <span class="level-num">LEVEL 01</span>
+          <h2>About the Player</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p class="lede">
+              I'm a game developer who likes building things people can actually
+              play with their thumbs — tight parking maneuvers, word grids under
+              a ticking clock, the small satisfying "click" of a level
+              completed.
+            </p>
+            <p>
+              My path runs from a small secondary school in Surkhet to a college
+              in Kathmandu, and from there into Unity, C#, and shipped mobile
+              games. I care about clean controls, readable UI, and games that
+              respect a player's time.
+            </p>
+          </div>
+
+          <div class="quest-log reveal">
+            <h3 class="quest-log-title">Quest Log <span>— Education</span></h3>
+            <ol class="quest-list">
+              <li class="quest-item">
+                <span class="quest-tag">COMPLETED</span>
+                <div class="quest-body">
+                  <p class="quest-name">SEE — Secondary Education</p>
+                  <p class="quest-place">
+                    Eager Bridge Secondary School, Surkhet, Nepal
+                  </p>
+                </div>
+              </li>
+              <li class="quest-item">
+                <span class="quest-tag">COMPLETED</span>
+                <div class="quest-body">
+                  <p class="quest-name">+2 — Higher Secondary Education</p>
+                  <p class="quest-place">
+                    Capital College and Research Center, Kathmandu, Nepal
+                  </p>
+                </div>
+              </li>
+              <li class="quest-item quest-item-active">
+                <span class="quest-tag quest-tag-active">IN PROGRESS</span>
+                <div class="quest-body">
+                  <p class="quest-name">Game Development — Ongoing</p>
+                  <p class="quest-place">
+                    Building, shipping, and polishing games
+                  </p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== LEVEL 02 — SKILLS ===== -->
+      <section class="level level-alt" id="skills">
+        <div class="level-head">
+          <span class="level-num">LEVEL 02</span>
+          <h2>Inventory &amp; Stats</h2>
+        </div>
+
+        <div class="inventory-grid">
+          <div class="inv-card reveal">
+            <h3><span class="inv-icon">⌨</span> Languages</h3>
+            <ul class="tag-row">
+              <li>Python</li>
+              <li>JavaScript</li>
+              <li>C#</li>
+              <li>SQL</li>
+            </ul>
+          </div>
+
+          <div class="inv-card reveal">
+            <h3><span class="inv-icon">🎮</span> Tech Stack</h3>
+            <ul class="tag-row">
+              <li>2D Game Development</li>
+              <li>3D Game Development</li>
+            </ul>
+          </div>
+
+          <div class="inv-card reveal">
+            <h3><span class="inv-icon">✎</span> Craft</h3>
+            <ul class="tag-row">
+              <li>Graphic Design</li>
+              <li>Game Design</li>
+              <li>UI / UX for Games</li>
+              <li>Level Design</li>
+            </ul>
+          </div>
+
+          <div class="inv-card reveal">
+            <h3><span class="inv-icon">🛠</span> Tools</h3>
+            <ul class="tag-row">
+              <li>Unity</li>
+              <li>Figma</li>
+              <li>VS Code</li>
+              <li>Git &amp; GitHub</li>
+              <li>Blender</li>
+              <li>Photoshop</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== LEVEL 03 — PROJECTS ===== -->
+      <section class="level" id="projects">
+        <div class="level-head">
+          <span class="level-num">LEVEL 03</span>
+          <h2>Cartridge Case</h2>
+          <p class="level-sub">
+            Two shipped titles. Insert cartridge to preview.
+          </p>
+        </div>
+
+        <div class="cart-grid">
+          <!-- CARTRIDGE 1 -->
+          <article class="cartridge reveal" data-game="parking">
+            <div class="cart-cover">
+              <img src="assets/3d/icon.png" alt="Parking Master 3D icon" />
+              <span class="cart-genre">DRIVING · PARKING SIM</span>
+            </div>
+            <div class="cart-info">
+              <h3>Parking Master 3D</h3>
+              <p>
+                A satisfying 3D parking &amp; driving game — pick a car, thread
+                it through tight spaces across 16+ hand-built levels, and beat
+                the clock.
+              </p>
+              <ul class="tag-row tag-row-sm">
+                <li>Unity</li>
+                <li>C#</li>
+                <li>3D</li>
+                <li>Mobile</li>
+              </ul>
+              <button
+                class="btn btn-small btn-open"
+                data-target="modal-parking"
+              >
+                View Screens ▸
+              </button>
+            </div>
+          </article>
+
+          <!-- CARTRIDGE 2 -->
+          <article class="cartridge reveal" data-game="jioz">
+            <div class="cart-cover">
+              <img src="assets/2d/8.png" alt="Word Jioz icon" />
+              <span class="cart-genre">WORD SEARCH · PUZZLE</span>
+            </div>
+            <div class="cart-info">
+              <h3>Jioz Word</h3>
+              <p>
+                A classic 10×10 word search built for quick sessions —
+                categories from countries to capitals, a 60-second timer, and a
+                clean, beach-bright interface.
+              </p>
+              <ul class="tag-row tag-row-sm">
+                <li>Unity</li>
+                <li>C#</li>
+                <li>2D</li>
+                <li>Mobile</li>
+              </ul>
+              <button class="btn btn-small btn-open" data-target="modal-jioz">
+                View Screens ▸
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ===== LEVEL 04 — CONTACT ===== -->
+      <section class="level level-alt" id="contact">
+        <div class="continue-screen">
+          <p class="eyebrow blink">◉ GAME PAUSED</p>
+          <h2>Continue?</h2>
+          <p class="continue-sub">
+            Have a project, a job, or just want to talk shop about parking
+            physics and word grids? Send a message.
+          </p>
+          <div class="continue-actions">
+            <a
+              href="mailto:kiranneupanegamerz@gmail.com"
+              class="btn btn-primary"
+              >✉ Email Me</a
+            >
+            <a href="https://github.com/kiran33231/" class="btn btn-ghost"
+              >GitHub</a
+            >
+            <a
+              href="https://www.instagram.com/vidhayak.exe/"
+              class="btn btn-ghost"
+              >Instagram</a
+            >
+            <a
+              href="https://www.facebook.com/kirana.n.yaupane.2025"
+              class="btn btn-ghost"
+              >Facebook</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        © <span id="year"></span> Player_Dev — Made with Unity, coffee, and one
+        too many parking retries.
+      </p>
+    </footer>
+
+    <!-- ===== MODALS ===== -->
+    <div class="modal-backdrop" id="modal-parking">
+      <div class="modal-box">
+        <button class="modal-close" data-close>✕</button>
+        <h3>Parking Master 3D</h3>
+        <div class="modal-gallery">
+          <img src="assets/3d/3.png" alt="Parking Master 3D main menu" />
+          <img src="assets/3d/4.png" alt="Parking Master 3D select car" />
+          <img src="assets/3d/5.png" alt="Parking Master 3D gameplay" />
+          <img src="assets/3d/6.png" alt="Parking Master 3D level select" />
+          <img src="assets/3d/7.png" alt="Parking Master 3D pause menu" />
+          <img src="assets/3d/8.png" alt="Parking Master 3D settings" />
+        </div>
+      </div>
+    </div>
+
+    <div class="modal-backdrop" id="modal-jioz">
+      <div class="modal-box">
+        <button class="modal-close" data-close>✕</button>
+        <h3>Word Jioz</h3>
+        <div class="modal-gallery">
+          <img src="assets/2d/1.png" alt="Word Jioz main menu" />
+          <img src="assets/2d/2.png" alt="Word Jioz puzzle select" />
+          <img src="assets/2d/3.png" alt="Word Jioz gameplay" />
+          <img src="assets/2d/4.png" alt="Word Jioz well done screen" />
+          <img src="assets/2d/5.png" alt="Word Jioz game over screen" />
+          <img src="assets/2d/6.png" alt="Word Jioz settings" />
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
